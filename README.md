@@ -13,6 +13,14 @@ For this I designed a Printed Circuit Board that will connect different componen
 <img width="550" height="450" alt="astro_circuit" src="https://github.com/user-attachments/assets/817afb4f-83e1-4919-bc92-90a5e373c519" />
 
 
+Changes in the PCB schematic & board look as the AMS Chip was not available. I will use AMS1117 stepdown 3.3V module. 
+
+
+<img width="1023" height="557" alt="schematic" src="https://github.com/user-attachments/assets/6f2d7731-9ea1-41c2-9d24-c9be74ed3aef" />
+
+
+<img width="831" height="622" alt="pcb board" src="https://github.com/user-attachments/assets/2207b9c1-8857-4beb-b771-6848322e2c8a" />
+
 
 
 # BOM

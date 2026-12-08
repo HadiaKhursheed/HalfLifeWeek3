@@ -27,9 +27,9 @@ Changes in the PCB schematic & board look as the AMS Chip was not available. I w
 
 | Part | What it's for | Qty | Unit | Total | 
 | --- | --- | --- | --- | --- | 
-| [TM1637 IC](https://www.sunrom.com/p/tm1637-soic20-led-display-and-keypad-driver-ic) | on board led controller on the pcb board | 1 | $0.31 | $0.31 |
-| [Leds](https://www.sunrom.com/p/red-led-3mm) | To make led segments on the pcb board | 30 | $0.04 | $1.20 | 
-| [Resistor](https://www.sunrom.com/p/0r5-1-1206-smd-shunt-resistor-05-ohms-0125w-18w) | to protect the on board ic when powered on | 2 | $0.04 | $0.08 | 
+| [Printed Circuit Board](https://robu.in/product/online-pcb-manufacturing-service/) | to connect buzzer, oled to esp board | 1 | $9.00 | $9.00 | 
+| [ESP12E board](https://robu.in/product/esp-12e/) | To make | 1 | $3.57 | $3.57 | 
+| [2.54mm 40-Pins Male Berg Strip Connector](https://makerbazar.in/products/berg-strip-40-pins) | to protect the on @ on | 2 | $0.04 | $0.08 | 
 | [Capacitor](https://www.sunrom.com/p/10uf-106-smd-50v-x7r-1206) | to protect the onboard ic from power surges | 2 | $0.03 | $0.06 | 
 | [ESP32-C3 Development Board](https://robu.in/product/esp32-c3-development-board-with-soldering/) | microcontroller board | 1 | $3.00 | $3.00 | 
 | [Jumper wires](https://robu.in/product/male-to-female-jumper-wires-40-pin-40cm/) | to connect pcb pins to esp32 pins | 1 | $1.02 | $1.02 | 

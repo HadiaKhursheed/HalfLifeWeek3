@@ -23,7 +23,7 @@
 7. [2026-10-25: I tested the OLED animation code by making circuit in Wokwi and simulating the code.](#2026-10-25-i-tested-the-oled-animation-code-by-making-circui)
 8. [2026-10-25: completed the pcb routing, added pcb art & exported gerber files.](#2026-10-25-completed-the-pcb-routing-added-pcb-art-exported-)
 9. [2026-12-08: Did some basic changes in PCB & now I will design the webpage of this project which can be used to make music through this astronaut.](#2026-12-08-did-some-basic-changes-in-pcb-now-i-will-design-t)
-10. [2026-12-09: Work session](#2026-12-09-work-session)
+10. [2026-12-09: designed images for website](#2026-12-09-designed-images-for-website)
 
 ## Design
 
@@ -137,8 +137,10 @@ Did some basic changes in PCB & now I will design the webpage of this project wh
 
 [Timelapse](https://lookout.hackclub.com/api/media/4c76a74f-d9eb-4f38-9ccc-1d5d995f3031/video.mp4)
 
-### 2026-12-09: Work session
+### 2026-12-09: designed images for website
 
 **0.27h**
+
+designed images for website
 
 [Timelapse](https://lookout.hackclub.com/api/media/ab5857cb-1fb6-4d99-823f-aba1ab03504d/video.mp4)

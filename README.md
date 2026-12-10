@@ -25,18 +25,18 @@ Changes in the PCB schematic & board look as the AMS Chip was not available. I w
 
 # BOM
 
-| Part | What it's for | Qty | Unit | Total | 
-| --- | --- | --- | --- | --- | 
-| [Printed Circuit Board](https://robu.in/product/online-pcb-manufacturing-service/) | to connect buzzer, oled to esp board | 1 | $9.00 | $9.00 | 
-| [ESP12E board](https://robu.in/product/esp-12e/) | To make | 1 | $3.57 | $3.57 | 
-| [2.54mm 40-Pins Male Berg Strip Connector](https://makerbazar.in/products/berg-strip-40-pins) | to protect the on on | 1 | $0.27 | $0.27 | 
-| [AMS1117 Step-Down Power Supply Module](https://makerbazar.in/products/ams1117-step-down-power-supply-module) | to protect the onboard ic from power surges | 1 | $0.20 | $0.20 | 
-| [5V Passive Buzzer](https://robu.in/product/1-month-warranty-1248/) | microcontroller board | 1 | $0.05 | $0.05 | 
-| [0.96inch 128x64 OLED Display Module](https://makerbazar.in/products/0-96-inch-128x64-oled-display-module?variant=47397087412464) | to connect pcb pins to esp32 pins | 1 | $2.04 | $2.04 | 
-| [WS2812B RGB LED](https://makerbazar.in/products/ws2812b-5050-rgb-led-lamp-panel-module?variant=48251035189488) | to connect buzzer, oled to esp board | 6 | $0.26 | $1.56 | 
-| **Parts subtotal** | — | — | — | **$16.69** | 
-| **Tax & shipping** | — | — | — | **$5.00** | 
-| **Total** | — | — | — | **$21.69** | 
+| Part | Qty | Unit | Total | 
+| --- | --- | --- | --- | 
+| [Printed Circuit Board](https://robu.in/product/online-pcb-manufacturing-service/) | 1 | $9.00 | $9.00 | 
+| [ESP12E board](https://robu.in/product/esp-12e/) | 1 | $3.57 | $3.57 | 
+| [2.54mm 40-Pins Male Berg Strip Connector](https://makerbazar.in/products/berg-strip-40-pins) | 1 | $0.27 | $0.27 | 
+| [AMS1117 Step-Down Power Supply Module](https://makerbazar.in/products/ams1117-step-down-power-supply-module) | 1 | $0.20 | $0.20 | 
+| [5V Passive Buzzer](https://robu.in/product/1-month-warranty-1248/) | 1 | $0.05 | $0.05 | 
+| [0.96inch 128x64 OLED Display Module](https://makerbazar.in/products/0-96-inch-128x64-oled-display-module?variant=47397087412464) | 1 | $2.04 | $2.04 | 
+| [WS2812B RGB LED](https://makerbazar.in/products/ws2812b-5050-rgb-led-lamp-panel-module?variant=48251035189488) | 6 | $0.26 | $1.56 | 
+| **Parts subtotal** | — | — | **$16.69** | 
+| **Tax & shipping** | — | — | **$5.00** | 
+| **Total** | — | — | **$21.69** | 
 
 
 

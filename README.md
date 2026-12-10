@@ -1,8 +1,26 @@
 # Musical Astronaut 
 In this project I am making an Astronaut toy musical by giving it musical tunes, face using oled display, wleds for extra party vibes. It is small enough to be kept on my desk. \
-For this I designed a Printed Circuit Board that will connect different components of the project togther easily. \
+For this I designed a Printed Circuit Board that will connect different components of the project together easily. \
 
 <img width="412" height="516" alt="idea" src="https://github.com/user-attachments/assets/c0031bca-8273-4d4d-97c0-797f26415ae5" />
+
+
+# Components Used
+1. **Oled display**-> for astronaut's facial expressions
+2. **Esp8266**-> works as a brain of the project
+3. **Passive buzzer**-> used to make different tunes
+4. **WS2812B leds**-> to glow in different colors while tune plays
+5. **PCB**-> that holds esp8266 chip in place 
+
+# Astronaut's Controls
+1. It will be controlled through website on our phone.
+2. We can connect to website AP network Esp8266 makes(just like connecting to someone's Wi-Fi)
+3. Website will contain Piano that a user can play buzzer tunes
+4. WS2812b LED lights will glow in different colors when tunes are playing
+5. I will be adding auto tunes modes, etc. when the basic test code works on hardware
+
+<img width="436" height="606" alt="control-webpage" src="https://github.com/user-attachments/assets/b0343ba7-b962-4397-9660-297e8390bedb" />
+
 
 
 

@@ -7,7 +7,7 @@ For this I designed a Printed Circuit Board that will connect different componen
 
 # Components Used
 1. **Oled display**-> for astronaut's facial expressions
-2. **Esp8266**-> works as a brain of the project
+2. **Esp8266**-> works as a brain of the project (also called esp12e when using its compact chip)
 3. **Passive buzzer**-> used to make different tunes
 4. **WS2812B leds**-> to glow in different colors while tune plays
 5. **PCB**-> that holds esp8266 chip in place 
@@ -33,8 +33,12 @@ For this I designed a Printed Circuit Board that will connect different componen
 
 Changes in the PCB schematic & board look as the AMS Chip was not available. I will use AMS1117 stepdown 3.3V module. 
 # How PCB will work?
-1. **ESP8266 (ESP12E)**-> Microcontroller that controls oled, buzzer & LED lights
-2. 
+5volts supply will be provided to the PCB from AMS1117 input. \
+AMS1117 converts 5Volts to stable 3.3volts for ESP12E as it requires 3.3volts. \
+When ESP12E gets power it works with OLED, Buzzer & LED lights easily. \
+If any of these three component require 5V or 3.3V I have given them seperate rail to connect from.
+
+
 
 <img width="723" height="357" alt="schematic" src="https://github.com/user-attachments/assets/6f2d7731-9ea1-41c2-9d24-c9be74ed3aef" />
 

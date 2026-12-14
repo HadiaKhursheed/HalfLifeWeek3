@@ -32,7 +32,9 @@ For this I designed a Printed Circuit Board that will connect different componen
 
 
 Changes in the PCB schematic & board look as the AMS Chip was not available. I will use AMS1117 stepdown 3.3V module. 
-
+# How PCB will work?
+1. **ESP8266 (ESP12E)**-> Microcontroller that controls oled, buzzer & LED lights
+2. 
 
 <img width="723" height="357" alt="schematic" src="https://github.com/user-attachments/assets/6f2d7731-9ea1-41c2-9d24-c9be74ed3aef" />
 
